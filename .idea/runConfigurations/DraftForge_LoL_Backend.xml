@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="DraftForge LoL Backend" type="PythonConfigurationType" factoryName="Python">
+    <module name="draftforge-lol" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/backend/main.py" />
+    <option="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
